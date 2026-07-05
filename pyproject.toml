@@ -1,0 +1,11 @@
+[project]
+name = "api-tester"
+version = "1.0.0"
+description = "Load test API endpoints"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = false
